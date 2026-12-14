@@ -77,7 +77,10 @@
 
 ## 📂 파일 구성 및 실험 결과 요약 *(9~10주차 완료 후 작성)*
 ### 업로드된 노트북 파일
-- `01_EDA_preprocessing.ipynb` : *(파일 설명 작성)*
+- `01_EDA_preprocessing.ipynb` :
+- - EDA: 결측치·중복 없음 확인, 타깃 비율(승인 62.2% / 거절 37.8%), cibil_score 550점 기준 승인율 급변(약 10% → 99%) 확인
+  - 전처리: loan_id 제거, 범주형 0/1 인코딩, 자산 음수 28건 → 0 처리, 8:2 층화 분할(random_state=42), StandardScaler(train에만 fit)
+  - 출력: `processed/with_cibil`, `processed/without_cibil` (모델링 노트북에서 공통 사용)
 - `02_modeling_DNN.ipynb` : *(파일 설명 작성)*
 
 ### 모델별 최종 성능 비교
