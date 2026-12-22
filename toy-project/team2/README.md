@@ -81,7 +81,7 @@
 - - EDA: 결측치·중복 없음 확인, 타깃 비율(승인 62.2% / 거절 37.8%), cibil_score 550점 기준 승인율 급변(약 10% → 99%) 확인
   - 전처리: loan_id 제거, 범주형 0/1 인코딩, 자산 음수 28건 → 0 처리, 8:2 층화 분할(random_state=42), StandardScaler(train에만 fit)
   - 출력: `processed/with_cibil`, `processed/without_cibil` (모델링 노트북에서 공통 사용)
-- TEAM2.ipynb	데이터 전처리, 베이스라인 모델, 모델 고도화 과정을 한 노트북에 섹션별로 정리
+- TEAM2_final.ipynb	데이터 전처리, 베이스라인 모델, 모델 고도화 과정을 한 노트북에 섹션별로 정리
 
 ### 2. 기존 베이스라인 모델
 
